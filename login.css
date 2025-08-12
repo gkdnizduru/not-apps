@@ -1,20 +1,40 @@
-body{ background: linear-gradient(45deg, #00e1ff, #f381f3, rgb(255, 192, 252) );
+body{margin: 0; background: linear-gradient(45deg, #00e1ff, #f381f3, rgb(255, 192, 252) );
 }
 button{
     margin-top: 10px;
-    display: block;
+    
     background: linear-gradient(45deg, #00e1ff, #f381f3, rgb(255, 192, 252) );
     text-decoration: dashed;
     border-radius: 50px;
     border: none;
+    color: white;
+    padding:10px;
+    width:100%;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    font-weight: 600;
+
 }
 .icon{
     margin-top:10px;
+   display: flex;
+   justify-content: center;
+   width: 100%;
+   gap: 20px;
 }
-form{display:flex;
+#registerForm{display:flex;
     flex-direction: column;
 justify-content: center;
 align-items: center;
+
+}
+
+#loginform{display:flex;
+    flex-direction: column;
+justify-content: center;
+align-items: center;
+
+
 }
 .container{
     width:100% ;
@@ -28,6 +48,34 @@ align-items: center;
 
 }
 .card{background: white;
-    width:500px;
-    height: 400px;
+    width:300px;
+    height: fit-content;
+    border-radius: 10px;
+    padding:25px;
+    box-sizing: border-box;
+}
+
+.hidden{
+    display: none;
+}
+    
+
+input{
+    width: 100%;
+    height: 20px;
+    border-radius:10px;
+    padding: 3px 5px ;
+    
+}
+label{
+    margin-bottom: -15px;
+
+}
+
+button:hover {
+  color: rgb(24, 163, 205);
+}
+
+button:disabled{
+    background: grey;
 }

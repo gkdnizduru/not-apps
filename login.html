@@ -1,35 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>gökdeniz</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-</head>
-<link rel="stylesheet" href="login.css">
-<body>
-  <div class="container">
-    <div class="card">
-        <h3>Login</h3>
-        <form>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="login.css" />
+  </head>
 
-            <label for="username">kullanıcı adı:</label> <br>
-            <input type="text" name="username" id="username" placeholder="kullanıcı adınızı giriniz"> <br>
-            <label for="username">şifre:</label> <br>
-            <input type="text" name="password" id="password" placeholder="şifrenizi giriniz"> <br>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div id="registerContainer" class="hidden">
+          <form id="registerForm">
+            <h2>Kayıt ol</h2>
+            <!-- //email start -->
+            <label for="username">email:</label> <br />
+            <input
+              type="text"
+              name="email"
+              id="email"
+              placeholder="email giriniz"
+              required
+            />
+            <br />
+
+            <!-- //username start -->
+            <label for="username">kullanıcı adı:</label> <br />
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="kullanıcı adınızı giriniz"
+              required
+            />
+            <br />
+            <!-- //username end   -->
+
+            <!-- //password start -->
+            <label for="username">şifre:</label> <br />
+            <input
+              type="text"
+              name="password"
+              id="password"
+              placeholder="şifrenizi giriniz"
+              required
+            />
+            <br />
+            <!-- //password end -->
+
+            <!-- //login button -->
+            <button type="submit" id="registerBtn">Kayıt Ol</button>
+            <!-- //login button end -->
+          </form>
+          <button onclick="login()">Giriş yapın</button>
+        </div>
+
+        <div id="loginContainer">
+          <form id="loginform">
+            <h2>Giriş yap</h2>
+
+            <!-- //username start -->
+            <label for="username">kullanıcı adı:</label> <br />
+            <input
+              type="text"
+              name="username-rg"
+              id="username-rg"
+              placeholder="kullanıcı adınızı giriniz"
+              required
+            />
+            <br />
+            <!-- //username end   -->
+
+            <!-- //password start -->
+            <label for="username">şifre:</label> <br />
+            <input
+              type="text"
+              name="password-rg"
+              id="password-rg"
+              placeholder="şifrenizi giriniz"
+              required
+            />
+            <br />
+            <!-- //password end -->
+
+            <!-- //login button -->
             <button type="submit">Giriş Yapın</button>
-            <input type="radio">Erkek</input><input type="radio">Kadın</input>
+            <!-- //login button end -->
+          </form>
+          <button onclick="register()">kayıt olun</button>
+        </div>
 
-            <div class="icon">
-                <a href="facebook" style="color:#4367b2;"><i class="fa-brands fa-facebook"></i></a>
-                 <a href="twitter" style="color:#1da1f2;"><i class="fa-brands fa-twitter"></i></a>
-                  <a href="google" style="color:#db4a39;"><i class="fa-brands fa-google"></i></a>
-            </div>
-
-        </form>
+        <div class="icon">
+          <a href="facebook" style="color: #4367b2"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="twitter" style="color: #1da1f2"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+          <a href="google" style="color: #db4a39"
+            ><i class="fa-brands fa-google"></i
+          ></a>
+        </div>
+      </div>
     </div>
-  </div>
-
-    </div>
-</body>
+    <script src="login.js"></script>
+  </body>
 </html>
